@@ -50,8 +50,8 @@ subprojects { project ->
         options {
             author = true
             version = true
-            links = ['https://docs.oracle.com/en/java/javase/11/docs/api/',
-                     'https://www.reactive-streams.org/reactive-streams-1.0.3-javadoc/']
+            //links = ['https://docs.oracle.com/en/java/javase/11/docs/api/',
+            //         'https://www.reactive-streams.org/reactive-streams-1.0.3-javadoc/']
             tagletPath tagletsProject.sourceSets.main.output.classesDirs.head()
             taglets 'AtlasManualTaglet'
             taglets 'ManualTaglet'
@@ -106,11 +106,11 @@ subprojects { project ->
             destinationDir = new File(rootDir, "build/docs/${project.archivesBaseName}")
             def version = project.version as String
             if (project.name != 'bson') {
-                options.linksOffline(*buildDocsUrl(version, 'bson'))
-                if (project.name != 'driver-core') options.linksOffline(*buildDocsUrl(version, 'mongodb-driver-core'))
+                //options.linksOffline(*buildDocsUrl(version, 'bson'))
+                //if (project.name != 'driver-core') options.linksOffline(*buildDocsUrl(version, 'mongodb-driver-core'))
                 if (project.name == 'driver-legacy') {
                     dependsOn javaMainProjects.find({ it.name == 'driver-sync' }).javadoc
-                    options.linksOffline(*buildDocsUrl(version, 'mongodb-driver-sync'))
+                    //options.linksOffline(*buildDocsUrl(version, 'mongodb-driver-sync'))
                 }
             }
         }
