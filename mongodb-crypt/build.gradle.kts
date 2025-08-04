@@ -70,7 +70,7 @@ val binariesArchiveName = "libmongocrypt-java.tar.gz"
  */
 val localBinariesArchiveName = "libmongocrypt-java-$downloadRevision.tar.gz"
 
-val downloadUrl: String = "https://mciuploads.s3.amazonaws.com/libmongocrypt/java/$downloadRevision/$binariesArchiveName"
+val downloadUrl: String = "https://gitlab.cee.redhat.com/pnc-workspace/mongo-crypt/-/raw/main/$downloadRevision/$binariesArchiveName?ref_type=heads&inline=false"
 
 val jnaMapping: Map<String, String> = mapOf(
     "rhel-62-64-bit" to "linux-x86-64",
